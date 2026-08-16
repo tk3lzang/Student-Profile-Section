@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
-    <style name="Theme.StudentProfile" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.StudentProfile" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_cst</item>
+        <item name="colorPrimaryVariant">@color/primary_cst</item>
+        <item name="colorOnPrimary">@color/surface_card</item>
+        <item name="colorSecondary">@color/accent_saffron</item>
+        <item name="colorSecondaryVariant">@color/accent_saffron</item>
+        <item name="colorOnSecondary">@color/primary_cst</item>
+        <item name="android:statusBarColor">@color/primary_cst</item>
+        <item name="android:windowBackground">@color/background_app</item>
+    </style>
 </resources>

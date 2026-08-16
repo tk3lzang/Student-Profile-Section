@@ -1,10 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- CST Theme Colors -->
+    <color name="primary_cst">#0F172A</color>
+    <color name="accent_saffron">#F59E0B</color>
+    <color name="accent_blue_rich">#2563EB</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="background_app">#F1F5F9</color>
+    <color name="text_main">#1E293B</color>
+    <color name="text_sub">#64748B</color>
+    <color name="status_error">#EF4444</color>
+    <color name="status_success">#10B981</color>
+    <color name="border_light">#E2E8F0</color>
+
+    <!-- Theme Selection Palette -->
+    <color name="color_navy">#0F172A</color>
+    <color name="color_saffron">#F59E0B</color>
+    <color name="color_emerald">#10B981</color>
+    <color name="color_royal">#2563EB</color>
+    <color name="color_maroon">#991B1B</color>
+    <color name="color_teal">#0D9488</color>
 </resources>

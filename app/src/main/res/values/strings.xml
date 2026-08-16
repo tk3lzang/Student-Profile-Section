@@ -1,3 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">StudentProfile</string>
+    <string name="app_name">Student Profile</string>
+    <string name="title_profile">Student Profile</string>
+    <string name="subtitle_profile">Academic Profile Information</string>
+
+    <string name="label_full_name">Full Name</string>
+    <string name="label_student_id">Student ID</string>
+    <string name="label_programme">Programme</string>
+    <string name="label_department">Department</string>
+    <string name="label_semester">Semester</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_phone">Mobile Number</string>
+
+    <!-- Input Placeholders -->
+    <string name="hint_full_name">Enter full name</string>
+    <string name="hint_student_id">02240180</string>
+    <string name="hint_programme">Select Programme</string>
+    <string name="hint_department">Select Department</string>
+    <string name="hint_semester">e.g. 6</string>
+    <string name="hint_email">stdno.cst@rub.edu.bt</string>
+    <string name="hint_phone">17XXXXXX / 77XXXXXX</string>
+    <string name="prefix_phone">+975 </string>
+
+    <!-- CST Academic Data -->
+    <string-array name="departments">
+        <item>Civil &amp; Environmental Engineering Department</item>
+        <item>Architecture Department</item>
+        <item>Computing Technologies Department</item>
+        <item>Electrical &amp; Electronics Engineering Department</item>
+        <item>Mechanical Engineering Department</item>
+    </string-array>
+
+    <string-array name="programs_civil">
+        <item>Civil Engineering (4-year BE)</item>
+        <item>Engineering Geology (4-year BE)</item>
+        <item>Water Resources Engineering (4-year BE)</item>
+        <item>Master in Construction Management</item>
+    </string-array>
+
+    <string-array name="programs_architecture">
+        <item>Bachelor of Architecture (5-year program)</item>
+    </string-array>
+
+    <string-array name="programs_computing">
+        <item>Information Technology (4-year BE)</item>
+        <item>Software Engineering</item>
+    </string-array>
+
+    <string-array name="programs_electrical">
+        <item>Electronics &amp; Communication Engineering</item>
+        <item>Electrical Engineering</item>
+        <item>Master in Renewable Energy</item>
+    </string-array>
+
+    <string-array name="programs_mechanical">
+        <item>Mechanical Engineering (BE program)</item>
+    </string-array>
+
+    <!-- Actions -->
+    <string name="btn_save">Save Profile</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_edit">Edit</string>
 </resources>
